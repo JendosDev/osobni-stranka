@@ -8,6 +8,7 @@
   --accent: #1d4ed8;
   --accent-contrast: #ffffff;
   --focus-ring: #b45309;
+  --scrollbar: #94a3b8;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -20,6 +21,7 @@
     --accent: #93c5fd;
     --accent-contrast: #0f172a;
     --focus-ring: #fbbf24;
+    --scrollbar: #64748b;
   }
 }
 
@@ -31,6 +33,7 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-color: var(--scrollbar) var(--bg);
 }
 
 body {
