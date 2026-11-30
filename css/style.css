@@ -33,12 +33,6 @@ html {
   scroll-behavior: smooth;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
-
 body {
   margin: 0;
   font-family: system-ui, -apple-system, sans-serif;
@@ -201,4 +195,42 @@ footer {
   border-top: 0.0625rem solid var(--border);
   color: var(--text-muted);
   font-size: 0.875rem;
+}
+
+/* ===== Media rules (krok 3) ===== */
+
+/* Šířka okna – větev feature/sirka (mobile first) */
+@media (min-width: 40em) {
+  /* TODO */
+}
+
+@media (min-width: 60em) {
+  /* TODO */
+}
+
+@media (min-width: 80em) {
+  /* TODO */
+}
+
+/* Vyšší kontrast – větev feature/vyssi-kontrast */
+@media (prefers-contrast: more) {
+  /* TODO */
+}
+
+/* Omezený pohyb – větev feature/omezeny-pohyb */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  /* TODO: ošetřit animaci karet a vlastní přechody */
+}
+
+/* Průhlednost – větev feature/pruhlednost */
+@media (prefers-reduced-transparency: reduce) {
+  /* TODO */
+}
+
+/* Vynucené barvy – větev feature/vynucene-barvy */
+@media (forced-colors: active) {
+  /* TODO */
 }
