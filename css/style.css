@@ -192,6 +192,10 @@ a {
   color: var(--accent);
 }
 
+address {
+  font-style: normal;
+}
+
 footer {
   padding-block: 1.75rem;
   border-top: 0.0625rem solid var(--border);
