@@ -153,22 +153,25 @@ img {
   margin-block: 1rem;
 }
 
-table {
-  display: block;
+/* Posouvat se může jen tabulka, ne celá stránka (WCAG 1.4.10 to u tabulek dovoluje) */
+.table-wrap {
   max-width: 100%;
   overflow-x: auto;
+  background-color: var(--surface);
+  border: 0.0625rem solid var(--border);
+  border-radius: 0.75rem;
+}
+
+table {
   width: 100%;
   border-collapse: collapse;
-  background-color: var(--surface);
-  border-radius: 0.75rem;
-  border: 0.0625rem solid var(--border);
 }
 
 caption {
+  padding: 0.75rem 0.875rem 0.5rem;
   font-size: 0.9375rem;
   font-weight: 600;
   text-align: left;
-  margin-bottom: 0.5rem;
   color: var(--text-muted);
 }
 
@@ -177,6 +180,11 @@ td {
   padding: 0.75rem 0.875rem;
   text-align: left;
   border-bottom: 0.0625rem solid var(--border);
+}
+
+tbody tr:last-child th,
+tbody tr:last-child td {
+  border-bottom: none;
 }
 
 thead th {
