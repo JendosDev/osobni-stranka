@@ -409,5 +409,24 @@ a:hover {
 
 /* Vynucené barvy – větev feature/vynucene-barvy */
 @media (forced-colors: active) {
-  /* TODO */
+  /* box-shadow tu zmizí, proto okraje a fokus kreslí border a outline v systémových barvách */
+  .card,
+  .table-wrap {
+    border: 0.0625rem solid CanvasText;
+  }
+
+  nav a,
+  .skip-link {
+    border: 0.125rem solid ButtonText;
+  }
+
+  .site-header,
+  footer {
+    border-color: CanvasText;
+  }
+
+  :focus-visible,
+  #obsah:focus-visible {
+    outline-color: Highlight;
+  }
 }
