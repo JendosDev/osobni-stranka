@@ -106,7 +106,7 @@ footer {
 /* Na úzkém displeji je navigace mřížka dvou širokých tlačítek */
 nav ul {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.5rem;
   list-style: none;
   padding: 0;
@@ -220,7 +220,7 @@ footer {
 
   #o-mne {
     display: grid;
-    grid-template-columns: 12.5rem 1fr;
+    grid-template-columns: 12.5rem minmax(0, 1fr);
     column-gap: 1.5rem;
     align-items: start;
   }
@@ -239,7 +239,7 @@ footer {
 
   .site-header {
     display: grid;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto;
     column-gap: 2rem;
     align-items: end;
   }
@@ -252,7 +252,7 @@ footer {
 
   #projekty {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.25rem;
   }
 
@@ -274,7 +274,7 @@ footer {
   }
 
   #projekty {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
