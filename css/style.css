@@ -6,6 +6,7 @@
   --text-muted: #475569;
   --border: #cbd5e1;
   --accent: #1d4ed8;
+  --link: #1d4ed8;
   --accent-contrast: #ffffff;
   --focus-ring: #b45309;
   --scrollbar: #94a3b8;
@@ -19,6 +20,7 @@
     --text-muted: #cbd5e1;
     --border: #475569;
     --accent: #93c5fd;
+    --link: #93c5fd;
     --accent-contrast: #0f172a;
     --focus-ring: #fbbf24;
     --scrollbar: #64748b;
@@ -193,7 +195,7 @@ thead th {
 }
 
 a {
-  color: var(--accent);
+  color: var(--link);
 }
 
 address {
@@ -293,6 +295,7 @@ footer {
     --text-muted: #1e293b;
     --border: #000000;
     --accent: #1e3a8a;
+    --link: #1e3a8a;
     --accent-contrast: #ffffff;
     --focus-ring: #9a3412;
   }
@@ -343,6 +346,7 @@ footer {
     --text-muted: #e2e8f0;
     --border: #ffffff;
     --accent: #bfdbfe;
+    --link: #bfdbfe;
     --accent-contrast: #000000;
     --focus-ring: #fde047;
   }
