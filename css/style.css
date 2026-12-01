@@ -44,6 +44,7 @@ body {
   background-color: var(--bg);
   color: var(--text);
   overflow-wrap: break-word;
+  background-image: radial-gradient(circle at 0 0, color-mix(in srgb, var(--accent) 10%, transparent), transparent 40rem);
 }
 
 .skip-link {
@@ -137,7 +138,8 @@ section {
 }
 
 .card {
-  background-color: var(--surface);
+  background-color: color-mix(in srgb, var(--surface) 80%, transparent);
+  backdrop-filter: blur(0.75rem);
   border: 0.0625rem solid var(--border);
   border-radius: 0.75rem;
   padding: clamp(1rem, 4vw, 1.5rem);
@@ -399,7 +401,10 @@ a:hover {
 
 /* Průhlednost – větev feature/pruhlednost */
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--surface);
+    backdrop-filter: none;
+  }
 }
 
 /* Vynucené barvy – větev feature/vynucene-barvy */
