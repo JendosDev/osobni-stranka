@@ -4,7 +4,7 @@ Osobní prezentační stránka studenta IT: krátké představení, tři vybran�
 přehled dovedností a kontakt. Stránka je napsaná v čistém HTML a CSS
 s důrazem na přístupnost (WCAG 2.2, úroveň AA).
 
-Nasazená verze: TODO (doplní se po nasazení na GitHub Pages)
+Nasazená verze: https://jendosdev.github.io/osobni-stranka/
 
 ## Media rules
 
