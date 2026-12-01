@@ -347,11 +347,54 @@ footer {
 }
 
 /* Omezený pohyb – větev feature/omezeny-pohyb */
+@keyframes karta-objeveni {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.card {
+  animation: karta-objeveni 0.5s ease-out backwards;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 0.5rem 1.5rem rgba(15, 23, 42, 0.15);
+}
+
+a {
+  text-underline-offset: 0.15em;
+  transition: text-underline-offset 0.2s ease;
+}
+
+a:hover {
+  text-underline-offset: 0.3em;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  /* TODO: ošetřit animaci karet a vlastní přechody */
+
+  .card {
+    animation: none;
+    transition: box-shadow 0.2s ease;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+
+  a {
+    transition: none;
+  }
 }
 
 /* Průhlednost – větev feature/pruhlednost */
