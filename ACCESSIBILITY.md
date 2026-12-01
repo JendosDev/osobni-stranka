@@ -8,7 +8,7 @@ test klávesnicí) a výsledky jsou zapsané níže.
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
 | Lighthouse (Accessibility) | 100 (Best Practices 96 kvůli chybě 404 favicon.ico v konzoli) | 100 (Performance 96, Best Practices 100, SEO 100) |
-| WAVE (Errors a Contrast Errors) | DOPLNIT | DOPLNIT |
+| WAVE (Errors a Contrast Errors) | – (spuštěno až po opravách) | 0 Errors, 0 Contrast Errors, 0 Alerts |
 | axe-core | 1 chyba: landmark-unique (region tabulky měl stejný název jako sekce) | 0 chyb |
 | Test klávesnicí | Po Enter na „Přejít na obsah“ zůstal fokus na `body`, další Tab skočil znovu do navigace | Fokus po Enter přejde na `main`, další Tab pokračuje v obsahu; fokus je vždy viditelný (obrys 3 px) a nikde nevzniká past |
 
