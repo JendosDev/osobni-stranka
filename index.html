@@ -3,17 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
-  <meta name="color-scheme" content="light">
-  <title>TODO: Jméno Příjmení – osobní stránka</title>
+  <meta name="color-scheme" content="light dark">
+  <title>Jan Karel Veselý – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#obsah">Přejít na obsah</a>
 
   <header class="site-header">
-    <h1>TODO: Jméno Příjmení</h1>
-    <p>TODO: jedna věta o vás.</p>
+    <h1>Jan Karel Veselý</h1>
+    <p>Student IT, nadšenec do calisthenics, šachů a Linuxu.</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -28,52 +27,78 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-      <p>TODO: pár vět o vás.</p>
+      <img src="img/profil.jpg" alt="Portrét Jana Karla Veselého" width="200" height="200">
+      <p>Ahoj, jmenuji se Honza a studuji informační technologie. Ve volném čase se věnuji vývoji webových aplikací, správě linuxových serverů a silovému cvičení s vlastní vahou. Když zrovna nesedím u kódu nebo na hrazdě, rád si zahraju šachy nebo si odpočinu u klavíru.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
+
       <article class="card">
-        <h3>TODO: název projektu</h3>
-        <p>TODO: stručný popis projektu.</p>
+        <h3>PoBox – chytrý výdejní box</h3>
+        <img src="img/po-box.jpg" alt="Ukázka uživatelského rozhraní webové aplikace PoBox" width="600" height="350">
+        <p>Full-stack webová aplikace pro správu zásilkových boxů postavená na Reactu a Java Spring Boot. Řeší generování PIN kódů, komunikaci přes REST API a celý proces vyzvednutí zásilky.</p>
+      </article>
+
+      <article class="card">
+        <h3>Web Horská chata Vyhlídka</h3>
+        <img src="img/horska-chata.png" alt="Náhled responzivních webových stránek Horská chata Vyhlídka" width="600" height="350">
+        <p>Dvoustránková responzivní prezentace horské chaty využívající CSS Grid a Flexbox. Web podporuje automatické přepínání světlého a tmavého režimu i vlastní styl pro tisk.</p>
+      </article>
+
+      <article class="card">
+        <h3>Telnet Nyan Cat server</h3>
+        <img src="img/nyancat-server.png" alt="Terminál s běžící animací Nyan Cat přes protokol Telnet" width="600" height="350">
+        <p>Konfigurace síťové služby na linuxovém VPS pomocí systemd socketů, která umožňuje uživatelům připojit se přes protokol Telnet a zobrazit animaci přímo v příkazovém řádku.</p>
       </article>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
-      <table>
-        <caption>TODO: popisek tabulky</caption>
-        <thead>
-          <tr>
-            <th scope="col">Dovednost</th>
-            <th scope="col">Úroveň</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">TODO: dovednost</th>
-            <td>TODO: úroveň</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-wrap" role="region" aria-labelledby="dovednosti-nadpis" tabindex="0">
+        <table>
+          <caption>Přehled technických dovedností a znalostí</caption>
+          <thead>
+            <tr>
+              <th scope="col">Dovednost</th>
+              <th scope="col">Úroveň</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">HTML5 &amp; CSS3</th>
+              <td>Pokročilý</td>
+            </tr>
+            <tr>
+              <th scope="row">JavaScript / React</th>
+              <td>Mírně pokročilý</td>
+            </tr>
+            <tr>
+              <th scope="row">Java (Spring Boot) &amp; C#</th>
+              <td>Mírně pokročilý</td>
+            </tr>
+            <tr>
+              <th scope="row">Linux a správa serverů</th>
+              <td>Pokročilý</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
-        <p>E-mail: <a href="mailto:TODO">TODO</a></p>
+        <p>E-mail: <a href="mailto:vesjan007@gmail.com">vesjan007@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/JendosDev" target="_blank" rel="noopener noreferrer">JendosDev</a></p>
+        <p>Lokalita: Praha / Rakovník</p>
       </address>
     </section>
 
   </main>
 
   <footer>
-    <p>© TODO: rok a jméno</p>
+    <p>© 2026 Jan Karel Veselý</p>
   </footer>
 </body>
 </html>
