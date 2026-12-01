@@ -283,7 +283,67 @@ footer {
 
 /* Vyšší kontrast – větev feature/vyssi-kontrast */
 @media (prefers-contrast: more) {
-  /* TODO */
+  /* Všechny dvojice textu a pozadí mají kontrast alespoň 7:1 (WCAG AAA) */
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --text: #000000;
+    --text-muted: #1e293b;
+    --border: #000000;
+    --accent: #1e3a8a;
+    --accent-contrast: #ffffff;
+    --focus-ring: #9a3412;
+  }
+
+  body,
+  .card,
+  .table-wrap {
+    background-image: none;
+  }
+
+  .card,
+  .table-wrap {
+    background-color: var(--surface);
+    backdrop-filter: none;
+    border-width: 0.125rem;
+  }
+
+  .site-header {
+    border-bottom-width: 0.125rem;
+  }
+
+  footer {
+    border-top-width: 0.125rem;
+  }
+
+  th,
+  td {
+    border-bottom-width: 0.125rem;
+  }
+
+  a,
+  nav a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.125rem;
+  }
+
+  :focus-visible {
+    outline-width: 0.25rem;
+  }
+}
+
+/* Kombinace: tmavý režim a vyšší kontrast zároveň */
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --surface: #000000;
+    --text: #ffffff;
+    --text-muted: #e2e8f0;
+    --border: #ffffff;
+    --accent: #bfdbfe;
+    --accent-contrast: #000000;
+    --focus-ring: #fde047;
+  }
 }
 
 /* Omezený pohyb – větev feature/omezeny-pohyb */
